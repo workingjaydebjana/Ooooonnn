@@ -1,0 +1,8 @@
+{
+  "name": "Sohagi Fashion",
+  "description": "Contai's premier women's clothing & saree boutique website featuring deep editorial pages, interactive outfit stylist, saree draping masterclass, WhatsApp video shopping, and comprehensive catalogs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

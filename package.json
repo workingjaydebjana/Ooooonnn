@@ -1,0 +1,21 @@
+{
+  "name": "workspace",
+  "version": "0.0.0",
+  "license": "MIT",
+  "private": true,
+  "workspaces": [
+    "artifacts/*",
+    "lib/*",
+    "scripts"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=@workspace/sohagi-fashion",
+    "build": "npm run build --workspace=@workspace/sohagi-fashion",
+    "preview": "npm run serve --workspace=@workspace/sohagi-fashion",
+    "lint": "tsc -p ./artifacts/sohagi-fashion/tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "prettier": "^3.5.0",
+    "typescript": "~5.7.3"
+  }
+}
